@@ -51,7 +51,7 @@ jobs:
             gcovr --merge-lines --exclude-throw-branches \
                   --exclude-unreachable-branches --sonarqube coverage.xml
       -  name: Run sonar-scanner
-         uses: SonarSource/sonarqube-scan-action@v8
+         uses: SonarSource/sonarqube-scan-action@v9
          env:
             GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
             SONAR_TOKEN: ${{secrets.SONAR_TOKEN}}
